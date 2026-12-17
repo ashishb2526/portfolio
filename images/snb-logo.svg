@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 124" role="img" aria-label="SocietyNotebook Logo">
+  <defs>
+    <!-- Rounded Hexagon Clip -->
+    <clipPath id="snb-hex-clip">
+      <path d="M53 8 Q60 4 67 8 L104 29 Q111 33 111 41 L111 83 Q111 91 104 95 L67 116 Q60 120 53 116 L16 95 Q9 91 9 83 L9 41 Q9 33 16 29 Z" />
+    </clipPath>
+    <linearGradient id="snb-coral-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f87171" />
+      <stop offset="55%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#dc2626" />
+    </linearGradient>
+    <linearGradient id="snb-coral-ribbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dc2626" />
+      <stop offset="50%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#b91c1c" />
+    </linearGradient>
+    <linearGradient id="snb-teal-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+    <linearGradient id="snb-teal-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#115e59" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#snb-hex-clip)">
+    <!-- Upper Coral-Red Hexagon Body -->
+    <rect x="0" y="0" width="120" height="82" fill="url(#snb-coral-top)" />
+
+    <!-- Subtle 3D Top Fold Shading -->
+    <path d="M9 36 L60 6 L111 36 L88 50 L60 32 L32 50 Z" fill="#fca5a5" opacity="0.22" />
+
+    <!-- White House Silhouette -->
+    <path d="M60 40 L86 60 L79 60 L79 82 L41 82 L41 60 L34 60 Z" fill="#ffffff" />
+
+    <!-- Coral-Red Left & Right Wrapping Arms -->
+    <path d="M9 48 Q26 56 41 60 L41 82 L9 82 Z" fill="url(#snb-coral-ribbon)" />
+    <path d="M111 48 Q94 56 79 60 L79 82 L111 82 Z" fill="url(#snb-coral-ribbon)" />
+
+    <!-- Red Window with 4 White Panes -->
+    <rect x="53" y="61" width="14" height="14" rx="2" fill="#ef4444" />
+    <line x1="60" y1="61" x2="60" y2="75" stroke="#ffffff" stroke-width="1.4" />
+    <line x1="53" y1="68" x2="67" y2="68" stroke="#ffffff" stroke-width="1.4" />
+
+    <!-- Bottom Teal Base (3D Split Left Light / Right Dark) -->
+    <polygon points="0,81 60,81 60,124 0,124" fill="url(#snb-teal-left)" />
+    <polygon points="60,81 120,81 120,124 60,124" fill="url(#snb-teal-right)" />
+    <path d="M9 81 L111 81 L111 84 L9 84 Z" fill="#000000" opacity="0.12" />
+  </g>
+</svg>

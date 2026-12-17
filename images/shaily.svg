@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 20 744 180" role="img" aria-label="Shaily Engineering Plastics Ltd">
+  <defs>
+    <clipPath id="shaily-emblem-clip">
+      <rect x="36" y="26" width="168" height="168" rx="34" ry="34" />
+    </clipPath>
+  </defs>
+
+  <!-- Left: Rounded-square S emblem -->
+  <g clip-path="url(#shaily-emblem-clip)">
+    <!-- Top-left light green -->
+    <path d="M36 26 H62 L120 110 H36 Z" fill="#8cc63f" />
+    <!-- Top-right teal blue -->
+    <path d="M98 26 H204 V76 H142 Z" fill="#23789b" />
+    <!-- Bottom-left orange -->
+    <path d="M36 144 H98 L142 194 H36 Z" fill="#ef824c" />
+    <!-- Bottom-right dark green -->
+    <path d="M120 110 H204 V194 H176 V154 Z" fill="#007236" />
+  </g>
+
+  <!-- Right: SHAILY wordmark + subtitle -->
+  <text x="236" y="128" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="108" font-weight="800" letter-spacing="4" fill="#5d5956">SHAILY</text>
+  <text x="240" y="174" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="600" letter-spacing="2.4" fill="#9c9794">Engineering Plastics Ltd</text>
+</svg>
